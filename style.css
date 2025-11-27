@@ -1,0 +1,78 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #5f72bd, #9b23ea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  width: 360px;
+  text-align: center;
+}
+
+.calculator input {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: none;
+  background: #f3f3f3;
+  border-radius: 10px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #d4d4d4;
+}
+
+button:active {
+  background-color: #ccc;
+}
+
+.custom-functions,
+.upload-section {
+  margin-top: 20px;
+}
+
+.custom-functions button {
+  margin: 5px;
+  background-color: #9b23ea;
+  color: white;
+}
+
+.upload-section input {
+  margin-top: 10px;
+  width: 100%;
+}
+
+#fileResults {
+  background-color: #f9f9f9;
+  padding: 10px;
+  text-align: left;
+  margin-top: 10px;
+  border-radius: 10px;
+}
